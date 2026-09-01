@@ -10,18 +10,23 @@ public class MainClass {
 		Scanner sc = new Scanner(System.in); 
 		
 		PersonBean p=new PersonBean();
-		p.setPid(101);
-		p.setName("Alex");
+		System.out.println("Enter Person's ID:");
+		p.setPid(sc.nextInt());
+		System.out.println("Enter Person's Name:");
+		p.setName(sc.next());
+		
+		
+		ProfBean pr = new ProfBean();
+		System.out.println("Enter Prof ID:");
+		pr.setProfid(sc.nextInt());
+		System.out.println("Enter Prof Name:");
+		pr.setProfname(sc.next());
+		pr.setPb(p);
 		
 		System.out.println("Person ID: "+p.getPid());
 		System.out.println("Person Name: "+p.getPname());
 		
-		ProfBean pr = new ProfBean();
-		
-		pr.setProfid(111);
-		pr.setProfname("John");
-		pr.setPb(p);
-		
+		System.out.println("----------------------------");
 		System.out.println("Prof ID: "+pr.getProfid());
 		System.out.println("Prof Name: "+pr.getProfname());
 		System.out.println(pr.getPb());
